@@ -72,5 +72,10 @@ As of now he has been highly useful for me to adapt old projects I don't know an
 
 Sometimes chatGPT cannot resolve a problem but Claude Code can, this may in part be due to Claude Code having access to more information but it might also just be Claude being more intelligent.
 
+## NEW TODO
+If wanting to learn everything formally, you can follow the [Claude certifications](https://www.pearsonvue.com/us/en/anthropic.html).
+
+Latest notes from Edouard needs to be added. Claude Code has sufficiently evolved for spec-driven-development to have become the norm. To start you can literally just ask Claude how to start your project with spec-driven-development. If a problem arises in your associated project, it may be harder to debug, a solution is to restart at zero with a better spec, or another solution is to wait for the next version of Claude working better and becoming able to debug the problem. Software factories, where software apps/products are created until one sticks, can now become dark factories where everything is done behind the scenes by Claude Code via spec-driven-development without human intervention. This allows a software factory to easily and quickly ship a lot of software apps/products.
+
 ## References
 Learned from 42 Belgium student _edesmed_, _rperez-t_, and briefly others.
